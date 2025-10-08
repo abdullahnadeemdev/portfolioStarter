@@ -32,7 +32,7 @@ const Services = () => {
           <Cards
             emoji={HeartEmoji}
             head={"Design"}
-            detail={"Figma, Sketch, Adobe, Adobe x.d"}
+            detail={"Figma, Sketch, Adobe"}
           />
         </div>
 
