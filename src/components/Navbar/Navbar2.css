@@ -1,0 +1,26 @@
+.n-list2{
+    position:absolute;
+    top:3.5rem;
+    right:0.5rem;
+    background:white;
+    border:2px solid #edf5a6;
+    border-radius:0.5rem;
+    padding:0.5rem;
+}
+ .n-list2>ul{
+        list-style:none;
+        display:flex;
+        flex-direction:column;
+        gap:5px;
+    }
+
+ .n-list2 li{
+    padding:2px;
+ }
+
+ .n-list2 li:hover{
+        background:var(--orange);
+        border-radius:3px;
+        color:white;
+ }
+

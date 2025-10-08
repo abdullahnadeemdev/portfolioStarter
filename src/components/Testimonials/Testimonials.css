@@ -1,0 +1,97 @@
+.t-wrapper{
+    padding:0px 3rem 0px 3rem;
+    display:flex;
+    height:100vh;
+    align-items:center;
+    justify-content:center;
+    margin-top:7rem;
+    flex-direction:column;
+    gap:2rem;
+    position:relative;
+}
+
+.t-heading{
+    align-self:start;
+    font-size:2rem;
+    font-weight:bold;
+}
+
+.t-head>*{
+    text-align:center;
+    font-size:2rem;
+    font-weight:bold;
+    margin-left:6px;
+}
+
+
+.t-heading span:nth-of-type(2){
+    color:var(--orange);
+}
+
+.t-blur1{
+    top:16rem;
+    left:38rem;
+}
+.t-blur2{
+    top:9rem;
+    left:0;
+}
+
+.testimonials{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:space-evenly;
+    padding:2rem;
+    width:30rem;
+    height:20rem;
+    background:#ffffff40;
+    border:7px solid var(--blueCard);
+    box-shadow: var(--boxShadow);
+    bordere-radius:20px;
+}
+
+.testimonials>img{
+    height:6rem;
+    width:6rem;
+    border-radius: 100%;
+}
+
+.testimonials>img{
+    color:var(--gray);
+}
+/* slider */
+.t-wrapper .swiper{
+    /* fixed the not sliding issue */
+    width:100%;
+    height:70%;
+}
+
+.t-wrapper .swiper-slide{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.t-wrapper .swiper-pagination-bullet-active{
+    background:var(--orange);
+}
+
+@media screen and (max-width:480px){
+    .t-wrapper{
+        padding:0;
+    }
+
+    .testimonials{
+        height:15rem;
+    }
+    .testimonials>img{
+        width:70px;
+        height:70px;
+    }
+
+    .t-head>*{
+        display:flex;
+        
+    }
+}

@@ -1,0 +1,78 @@
+.n-wrapper{
+    height: 10vh;
+    display: flex;
+    justify-content:space-between;
+}
+
+.n-left{
+    display:flex;
+    align-items:center;
+    flex:1;
+    gap:2rem; /* 32px */
+}
+
+.n-name{
+    font-size:1.2rem;
+    font-weight:bold;
+}
+
+.n-right{
+    flex:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:normal;
+}
+
+.n-list{
+    /* flex:10; */
+    /* background-color:red; */
+}
+.n-list>ul{ /*  > this means select only direct child
+    of this class {n-list} */
+    display:flex;
+    gap:2rem;
+    margin-right:4rem;
+    list-style:none;
+
+}
+.n-list ul li:hover{
+    cursor:pointer;
+    color:var(--orange);/*  this is only the variable
+    when we change this in the root the whole browser 
+    clr changes   */
+    /* color:orange;   this is browser set color */
+}
+
+.n-btn{
+    /* flex:2; */
+    width:5rem;
+}
+
+.menu-btn{
+    display:none;
+    width:4rem;
+    height:2rem;
+    position:static;
+    margin-right:-5.5rem;
+}
+.n-list2{
+        display:none;  
+    }
+
+@media screen and (max-width: 480px){
+    .n-list{
+        display:none;  
+    }
+
+    .n-btn{
+        display:none;
+    }
+    .menu-btn{
+    display:block;
+}
+.n-list2{    
+    display:block;
+}
+}
+

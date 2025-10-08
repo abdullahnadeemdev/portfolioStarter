@@ -1,0 +1,132 @@
+.intro{
+    display:flex;
+    height:77vh;
+    margin-top:6rem;
+}
+
+.in-left{
+    flex:1;
+    display:flex;
+    position:relative;/*  this is for all the 
+    childern inside with absolute positioning */
+    flex-direction:column;
+    gap:2rem;
+}
+
+
+.in-name{
+    display:flex;
+    flex-direction:column;/* y-axis  */
+}
+
+.in-name>:nth-child(1){
+    color:var(--black);
+    font-weight:bold; /* 700 */
+    font-size:3rem; /* 60px */
+}
+
+.in-name>:nth-child(2){
+    color:var(--orange);
+    font-size:3rem;
+    font-weight:bold;
+}
+
+.in-name>:nth-child(3){
+    font-weight:normal;
+    color:var(--gray);
+    font-size:14px; 
+    margin-top:10px
+}
+
+.in-btn{
+    width:6rem;
+    height:2rem;
+}
+
+.in-icon{
+    margin-top:3rem;
+    display:flex;
+    gap:0px;    
+}
+
+.in-icon>*{ /* the asterick selects all childs inside
+    the > selects the immediate childs or that are direct
+    not nested inside another div or span*/
+    transform: scale(0.5);
+    /* background:red; */
+}
+
+.in-icon>*{ 
+    cursor:pointer;
+}
+.in-right{
+    flex:1;
+    position:relative;
+}
+.in-right>*{
+    position:absolute;
+    z-index:1;
+}
+
+.in-right>:nth-child(1){
+    transform:scale(0.69);
+    left:-14%;
+    top:-8%;
+}
+
+.in-right>:nth-child(2){
+    transform:scale(0.67);
+    top:-4.6rem;
+    left:-3rem;
+}
+
+.in-right>:nth-child(3){
+    transform:scale(1.4);
+    left:28%;
+}
+
+.in-right>:nth-child(4){
+    transform:scale(0.6);
+    top:-19%;
+    left:-24%;
+    border-radius:50%;
+    padding:0px;
+
+}
+
+.blur{
+    position:absolute;
+    height:14rem;
+    width:22rem;
+    border-radius:50%;
+    background:#edd0ff;
+    filter:blur(150px);
+    z-index:-9;
+    top:-18%;
+    left:56%
+}
+
+@media screen and (max-width:480px){
+    .intro{
+        flex-direction:column;
+        gap:3rem;
+        height:60rem;
+        margin-top:3rem;
+    }
+
+    .in-icon{
+        margin-top:1rem;
+    }
+
+    .in-right{
+        transform:scale(0.6);
+        top:-4rem;
+        left:-3rem;
+    }
+    .blur{
+        display:none;
+    }
+    .floatingdiv:nth-of-type(1){
+        top:-7rem !important;
+    }
+}
