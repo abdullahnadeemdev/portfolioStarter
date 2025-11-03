@@ -8,6 +8,7 @@ import "swiper/css";
 
 import { useContext } from "react";
 import { themeContext } from "../../Context";
+import { Pagination } from "swiper/modules";
 
 const Portfolio = () => {
   const theme = useContext(themeContext);
@@ -24,7 +25,8 @@ const Portfolio = () => {
         spaceBetween={30}
         slidesPerView={3}
         grabCursor={true}
-        className="portfolio-slider"
+        modules={[Pagination]}
+        pagination={{ clickable: true }}
       >
         <SwiperSlide>
           <img src={Sidebar} alt="" />
